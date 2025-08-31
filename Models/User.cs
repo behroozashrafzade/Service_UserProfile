@@ -19,14 +19,17 @@
                     Id = Guid.NewGuid(),
                     FirstName = "John",
                     LastName = "Doe",
-                    Email = "JohnDoe@gmail.com"
+                    Email = "JohnDoe@gmail.com",
+                    DateOfBirth = DateTime.Now
+
 
                 },
                 new User {
                     Id = Guid.NewGuid(),
                     FirstName = "Jane",
                     LastName = "Doe",
-                    Email = "JaneDoe@gmail.com"
+                    Email = "JaneDoe@gmail.com",
+                    DateOfBirth= DateTime.Now
                 }
             };
     }
